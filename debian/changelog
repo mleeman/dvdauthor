@@ -1,3 +1,9 @@
+dvdauthor (0.7.2-4~televic13+1) trixie-televic-unstable; urgency=medium
+
+  * d/control: add Priority: optional, Standards-Version 4.7.2
+
+ -- Marc Leeman <marc.leeman@gmail.com>  Fri, 11 Dec 2026 13:55:59 +0100
+
 dvdauthor (0.7.2-4) unstable; urgency=medium
 
   * d/copyright: fix old FSF address
