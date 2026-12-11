@@ -1,0 +1,30 @@
+Description: dvdvm.h: include compat.h so "bool" is declared consistently
+ dvdvm.h uses "bool" without providing its definition. Depending on the
+ include order, the extern declaration of allowallreg could see a different
+ type (signed char) than its definition in dvdauthor.c (_Bool).
+Author: Marc Leeman <marc.leeman@gmail.com>
+Bug-Debian: https://bugs.debian.org/688393
+Forwarded: not-needed
+
+--- a/src/compat.h
++++ b/src/compat.h
+@@ -1,3 +1,6 @@
++#ifndef COMPAT_H
++#define COMPAT_H
++
+ // basic headers
+ #define _GNU_SOURCE /* really just for strndup */
+ 
+@@ -252,3 +255,5 @@
+   );
+   /* parses colorstr and returns the resulting colour. Will abort the process
+     on any errors. */
++
++#endif /* COMPAT_H */
+--- a/src/dvdvm.h
++++ b/src/dvdvm.h
+@@ -1,3 +1,4 @@
++#include "compat.h" /* defines bool consistently with the definition in dvdauthor.c */
+ #include <stdlib.h>
+ #include <string.h>
+ 
