@@ -3,3 +3,4 @@
 0003-autotools-use-pkg-config-to-test-freetype2.patch
 0004-autotools-use-pkg-config-to-test-libxml2.patch
 0005-autotools-clean-cruft.patch
+0006-dvdvm.h-include-compat.h-for-consistent-bool.patch
