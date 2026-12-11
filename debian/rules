@@ -7,3 +7,9 @@ export DEB_BUILD_MAINT_OPTIONS = hardening=+all
 
 %:
 	dh $@
+
+# upstream ships a file called "clean", which would otherwise satisfy the
+# catch-all rule above and prevent dh from running
+.PHONY: clean
+clean:
+	dh $@
