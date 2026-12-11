@@ -1,3 +1,16 @@
+dvdauthor (0.7.2-4) unstable; urgency=medium
+
+  * d/copyright: fix old FSF address
+  * d/control: update to Standards-Version 4.7.3
+  * d/salsa-ci.yml: add
+  * d/maintscript: Remove obsolete conffile /etc/video_format on upgrade
+    (Closes: #1029652)
+  * d/patches: add 0006-dvdvm.h-include-compat.h-for-consistent-bool.patch
+    (Closes: #688393)
+  * d/rules: do not call upstream clean script (Closes: #1044248)
+
+ -- Marc Leeman <marc.leeman@gmail.com>  Fri, 11 Dec 2026 13:47:48 +0100
+
 dvdauthor (0.7.2-3) unstable; urgency=medium
 
   [ Andreas Tille ]
