@@ -1,0 +1,12 @@
+doc/dvdauthor.1
+doc/dvddirdel.1
+doc/dvdunauthor.1
+doc/manpage.refs
+doc/mpeg2desc.1
+doc/spumux.1
+doc/spuunmux.1
+doc/video_format.7
+dvdauthor.spec
+src/dvdvml.c
+src/dvdvmy.c
+src/dvdvmy.h

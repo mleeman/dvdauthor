@@ -13,3 +13,10 @@ export DEB_BUILD_MAINT_OPTIONS = hardening=+all
 .PHONY: clean
 clean:
 	dh $@
+
+# autoreconf --force replaces the shipped INSTALL with automake's copy and
+# dh_autoreconf_clean would then delete it; keep the original instead
+override_dh_autoreconf:
+	cp -p INSTALL INSTALL.orig
+	dh_autoreconf -XINSTALL
+	mv -f INSTALL.orig INSTALL
